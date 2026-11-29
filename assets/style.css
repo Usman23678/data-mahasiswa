@@ -398,3 +398,244 @@ form button {
         flex-wrap: wrap;
     }
 }
+
+/* FORM PAGE */
+
+.form-page {
+    min-height: calc(100vh - 190px);
+}
+
+.form-intro {
+    padding: 65px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-intro h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #263d32;
+}
+
+.form-intro h1 span {
+    color: #c58d4c;
+}
+
+.back-link {
+    color: #607c67;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding-bottom: 8px;
+}
+
+.back-link:hover {
+    color: #c58d4c;
+}
+
+.form-card {
+    background: #fff;
+    border: 1px solid #eae9e0;
+    border-radius: 8px;
+    padding: 35px 40px;
+    margin-bottom: 70px;
+    max-width: 850px;
+}
+
+.form-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #efeee8;
+}
+
+.form-heading h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    color: #263d32;
+}
+
+.form-heading p {
+    font-size: 12px;
+    color: #92968c;
+    margin-top: 7px;
+}
+
+.form-number {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #a17b4e;
+    font-weight: 700;
+}
+
+.form-alert {
+    background: #fff3ed;
+    border-left: 3px solid #c58d4c;
+    color: #9b563e;
+    padding: 13px 16px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #263d32;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    background: #fafaf6;
+    border: 1px solid #e5e4da;
+    border-radius: 5px;
+    outline: none;
+    color: #263d32;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #607c67;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(96, 124, 103, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #b2b3a9;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    padding-top: 10px;
+    margin-top: 30px;
+    border-top: 1px solid #efeee8;
+}
+
+.submit-button,
+.cancel-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.submit-button {
+    background: #263d32;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: #3c5949;
+}
+
+.cancel-button {
+    background: #f1f2eb;
+    color: #607c67;
+}
+
+.cancel-button:hover {
+    background: #e7e9df;
+}
+
+/* RESPONSIVE FORM */
+
+@media (max-width: 768px) {
+
+    .form-intro {
+        padding: 45px 0 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .form-intro h1 {
+        font-size: 32px;
+    }
+
+    .form-card {
+        padding: 25px 20px;
+        margin-bottom: 45px;
+    }
+
+    .form-heading h2 {
+        font-size: 20px;
+    }
+
+    .form-number {
+        font-size: 8px;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+
+    .submit-button,
+    .cancel-button {
+        flex: 1;
+    }
+}
+
+/* PERAPIAN LAYOUT FORM TAMBAH & EDIT */
+
+.form-page {
+    max-width: 1200px;
+    width: 84%;
+    margin: 0 auto;
+}
+
+/* Bagian judul */
+.form-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 55px 0 30px;
+}
+
+/* Link kembali */
+.back-link {
+    padding: 0;
+    margin: 0;
+}
+
+/* Kotak form */
+.form-card {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 60px;
+    padding: 35px 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-page {
+        width: 90%;
+    }
+
+    .form-card {
+        padding: 25px 20px;
+    }
+}
