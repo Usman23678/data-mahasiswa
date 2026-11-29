@@ -1,5 +1,10 @@
 <?php
+
 require_once 'config/koneksi.php';
+require_once 'classes/mahasiswa.php';
+
+// Membuat objek Mahasiswa
+$mahasiswa = new Mahasiswa($koneksi);
 
 $pesan = "";
 $npm = "";
@@ -21,27 +26,26 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     } else {
 
         try {
-            $sql = "INSERT INTO mahasiswa
-                    (npm, nama, jurusan, jenis_kelamin)
-                    VALUES (:npm, :nama, :jurusan, :jenis_kelamin)";
 
-            $stmt = $koneksi->prepare($sql);
-
-            $stmt->execute([
-                ':npm' => $npm,
-                ':nama' => $nama,
-                ':jurusan' => $jurusan,
-                ':jenis_kelamin' => $jenis_kelamin
-            ]);
+            // Menambahkan data menggunakan method insert()
+            $mahasiswa->insert(
+                $npm,
+                $nama,
+                $jurusan,
+                $jenis_kelamin
+            );
 
             header("Location: index.php");
             exit;
 
         } catch (PDOException $e) {
+
             $pesan = "Gagal menambahkan data. Periksa kembali data yang dimasukkan.";
+
         }
     }
 }
+
 ?>
 
 <!DOCTYPE html>

@@ -1,5 +1,10 @@
 <?php
+
 require_once 'config/koneksi.php';
+require_once 'classes/mahasiswa.php';
+
+// Membuat objek Mahasiswa
+$mahasiswa = new Mahasiswa($koneksi);
 
 $id = $_GET['id'] ?? null;
 
@@ -8,10 +13,8 @@ if (!$id || !ctype_digit((string)$id)) {
     exit;
 }
 
-// Mengambil data mahasiswa berdasarkan ID
-$stmt = $koneksi->prepare("SELECT * FROM mahasiswa WHERE id = ?");
-$stmt->execute([$id]);
-$mhs = $stmt->fetch(PDO::FETCH_ASSOC);
+// Mengambil data menggunakan method getById()
+$mhs = $mahasiswa->getById($id);
 
 if (!$mhs) {
     header("Location: index.php");
@@ -39,31 +42,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     } else {
 
         try {
-            $sql = "UPDATE mahasiswa SET
-                    npm = :npm,
-                    nama = :nama,
-                    jurusan = :jurusan,
-                    jenis_kelamin = :jenis_kelamin
-                    WHERE id = :id";
 
-            $stmt = $koneksi->prepare($sql);
-
-            $stmt->execute([
-                ':npm' => $npm,
-                ':nama' => $nama,
-                ':jurusan' => $jurusan,
-                ':jenis_kelamin' => $jenis_kelamin,
-                ':id' => $id
-            ]);
+            // Mengubah data menggunakan method update()
+            $mahasiswa->update(
+                $id,
+                $npm,
+                $nama,
+                $jurusan,
+                $jenis_kelamin
+            );
 
             header("Location: index.php");
             exit;
 
         } catch (PDOException $e) {
+
             $pesan = "Gagal mengubah data mahasiswa.";
+
         }
     }
 }
+
 ?>
 
 <!DOCTYPE html>
