@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f7f6f0;
+    color: #263d32;
+    font-family: 'DM Sans', Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #263d32;
+    color: #fff;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.brand-icon {
+    background: #d6a66a;
+    color: #263d32;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.brand-light {
+    color: #d6a66a;
+}
+
+.navbar-info {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #c4cec5;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1200px;
+    width: 84%;
+    margin: auto;
+}
+
+/* INTRO */
+
+.intro {
+    padding: 65px 0 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.eyebrow {
+    color: #a17b4e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.intro h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 46px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.intro h1 span {
+    color: #c58d4c;
+}
+
+.subtitle {
+    color: #81877f;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.date-label {
+    text-align: right;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #99988c;
+    line-height: 2;
+}
+
+.date-label strong {
+    font-size: 24px;
+    color: #263d32;
+}
+
+/* STATISTICS */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #fff;
+    border: 1px solid #eae9e0;
+    border-radius: 8px;
+    padding: 27px 10px;
+    margin-bottom: 65px;
+}
+
+.stat-item {
+    padding: 5px 30px;
+    border-right: 1px solid #e9e8df;
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-item p {
+    color: #777e76;
+    font-size: 13px;
+}
+
+.stat-item h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 36px;
+    margin: 8px 0 3px;
+    color: #263d32;
+}
+
+.stat-item span {
+    font-size: 11px;
+    color: #a3a69d;
+}
+
+/* DATA SECTION */
+
+.data-section {
+    margin-bottom: 70px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.section-desc {
+    font-size: 13px;
+    color: #888d83;
+    margin-top: 8px;
+}
+
+.add-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: #263d32;
+    color: white;
+    padding: 12px 19px;
+    text-decoration: none;
+    font-size: 12px;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.add-button span {
+    font-size: 19px;
+}
+
+.add-button:hover {
+    background: #3c5949;
+}
+
+/* TABLE */
+
+.table-wrapper {
+    background: #fff;
+    border: 1px solid #eae9e0;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+thead {
+    background: #f1f2eb;
+}
+
+th {
+    padding: 17px 20px;
+    text-align: left;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #7a8177;
+    font-weight: 700;
+}
+
+td {
+    padding: 19px 20px;
+    font-size: 13px;
+    color: #626a60;
+    border-bottom: 1px solid #efeee8;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #fafaf6;
+}
+
+.number {
+    color: #a3a69d;
+}
+
+.npm {
+    color: #a17b4e;
+    font-weight: 600;
+}
+
+.student-name {
+    color: #263d32;
+    font-weight: 600;
+}
+
+.gender {
+    background: #edf2e9;
+    color: #527052;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.actions a {
+    color: #607c67;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.actions a:hover {
+    color: #c58d4c;
+}
+
+.actions span {
+    color: #c5c5b9;
+    margin: 0 5px;
+}
+
+.empty {
+    text-align: center;
+    color: #999;
+    padding: 35px;
+}
+
+/* TABLE FOOTER */
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 3px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #a0a197;
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid #e7e5dc;
+    padding: 23px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #999b91;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* FORM */
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263d32;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dedfd5;
+    border-radius: 5px;
+    outline: none;
+    font-size: 13px;
+    background: #fff;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #607c67;
+}
+
+form button {
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar-info {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .intro {
+        padding: 45px 0 30px;
+    }
+
+    .intro h1 {
+        font-size: 34px;
+    }
+
+    .date-label {
+        display: none;
+    }
+
+    .statistics {
+        padding: 20px 5px;
+        margin-bottom: 45px;
+    }
+
+    .stat-item {
+        padding: 5px 12px;
+    }
+
+    .stat-item h2 {
+        font-size: 27px;
+    }
+
+    .stat-item p {
+        font-size: 11px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .footer {
+        padding: 20px 5%;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}

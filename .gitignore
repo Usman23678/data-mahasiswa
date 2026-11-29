@@ -1,0 +1,11 @@
+# Environment files
+.env
+.env.*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# PHP tooling and logs
+/vendor/
+*.log
