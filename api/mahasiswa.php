@@ -3,12 +3,15 @@
 header("Content-Type: application/json");
 
 require_once '../config/koneksi.php';
+require_once '../classes/mahasiswa.php';
 
 try {
 
-    $query = $koneksi->query("SELECT * FROM mahasiswa ORDER BY id DESC");
+    // Membuat objek Mahasiswa
+    $mahasiswa = new Mahasiswa($koneksi);
 
-    $data = $query->fetchAll(PDO::FETCH_ASSOC);
+    // Mengambil seluruh data mahasiswa
+    $data = $mahasiswa->getAll();
 
     echo json_encode([
         "status" => "success",
