@@ -1,14 +1,9 @@
 <?php
 
-class Mahasiswa
+require_once __DIR__ . '/BaseModel.php';
+
+class Mahasiswa extends BaseModel
 {
-    private $koneksi;
-
-    public function __construct($db)
-    {
-        $this->koneksi = $db;
-    }
-
     // Mengambil seluruh data mahasiswa
     public function getAll()
     {
@@ -64,6 +59,7 @@ class Mahasiswa
             $id
         ]);
     }
+
     // Menghapus data mahasiswa
     public function delete($id)
     {
